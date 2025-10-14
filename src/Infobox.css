@@ -1,12 +1,17 @@
-.InfoBox{
+.InfoBox {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
-  margin-top: 20px; 
 }
-.cardContainer{
-  width:100%;
-  display:flex;
-  justify-content:center;
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cardContainer .MuiCard-root {
+  max-width: 400px;  /* responsive width */
+  width: 90%;        /* scales on smaller screens */
 }
